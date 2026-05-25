@@ -1,0 +1,19 @@
+{
+  "name": "IT PRO ACTIVIST — Service Inventory",
+  "short_name": "IT PRO INV",
+  "description": "ল্যাপটপ সার্ভিস ইনভেনটরি ম্যানেজমেন্ট সিস্টেম",
+  "start_url": "index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111",
+  "theme_color": "#111",
+  "scope": ".",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='80' fill='%233b82f6'/%3E%3Ctext x='256' y='320' font-size='280' font-weight='bold' font-family='monospace' text-anchor='middle' fill='white'%3EIT%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
